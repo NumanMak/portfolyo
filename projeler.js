@@ -21,7 +21,8 @@ window.PROJELER = [
     id: "axostudy", ad: "axostudy", alan: "egitim", tarih: "Aralık 2026", renk: "#ff7f9f",
     ozet: "5. sınıflar için, çalıştıkça büyüyen bir aksolotl.",
     metin: "Öğrenci soru çözdükçe jeton kazanıyor, aksolotlunu besleyip büyütüyor. Konular 2026–2027 müfredat sırasına göre ilerliyor. Ekip projesi, ben geliştirenlerden biriyim.",
-    teknoloji: ["React", "TypeScript", "Vite"]
+    teknoloji: ["React", "TypeScript", "Vite"],
+    canli: "https://fatihtezcan.github.io/axostudy/", kod: "https://github.com/FatihTezcan/axostudy"
   },
   {
     id: "dart", ad: "Dart Vader", alan: "oyun", tarih: "Eylül 2026", renk: "#ff5a36",
