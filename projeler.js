@@ -42,7 +42,8 @@ window.PROJELER = [
     id: "nobet", ad: "Nöbet 66", alan: "arac", tarih: "Aralık 2026", renk: "#8f7bff",
     ozet: "Antrenmanı rütbe atlanan bir oyuna çeviren takipçi.",
     metin: "Set kaydettikçe Poyraz güçleniyor, 66 gecelik kulede ışıklar yanıyor. 114 hareket, hazır programlar ve haftalık canavarlar var. Karakter görselleri yapay zekâyla üretildi.",
-    teknoloji: ["JavaScript", "SVG", "localStorage"]
+    teknoloji: ["JavaScript", "SVG", "localStorage"],
+    canli: "https://numanmak.github.io/projeler/nobet-66/", kod: "https://github.com/NumanMak/projeler/tree/main/nobet-66"
   },
   {
     id: "silik", ad: "Silik", alan: "oyun", tarih: "Ekim 2026", renk: "#8fc78a",
@@ -55,24 +56,28 @@ window.PROJELER = [
     id: "insan", ad: "İnsan mısın lan sen?", alan: "oyun", tarih: "Ekim 2026", renk: "#e02a2a",
     ozet: "Kapıyı çalan insan mı, değil mi? 7 gece dayan.",
     metin: "PS1 tarzı 3D korku ve karar oyunu. Ziyaretçiyi sorguluyor, inceliyor, test ediyorsun; sonra içeri alıyor ya da gönderiyorsun. Gündüz televizyon bazen yanlış bilgi veriyor.",
-    teknoloji: ["JavaScript", "Three.js", "Node.js"]
+    teknoloji: ["JavaScript", "Three.js", "Node.js"],
+    canli: "https://numanmak.github.io/projeler/insan-misin-lan-sen/", kod: "https://github.com/NumanMak/projeler/tree/main/insan-misin-lan-sen"
   },
   {
     id: "webster", ad: "Sir Webster", alan: "egitim", tarih: "Kasım 2026", renk: "#e0a63a",
     ozet: "Silindir şapkalı bir örümcekle spor İngilizcesi.",
     metin: "Yüzme ve voleyboldan 40 kelimeyi kart, test ve kısa hikâyelerle öğretiyor. Öğrendiğin her kelime Sir Webster'ın ağında bir düğüm oluyor.",
-    teknoloji: ["JavaScript", "HTML/CSS"]
+    teknoloji: ["JavaScript", "HTML/CSS"],
+    canli: "https://numanmak.github.io/projeler/sir-webster/", kod: "https://github.com/NumanMak/projeler/tree/main/sir-webster"
   },
   {
     id: "gece", ad: "Gece Misafirleri", alan: "oyun", tarih: "Ekim 2026", renk: "#c9a24b",
     ozet: "Beş gece, on ziyaretçi, üç farklı son.",
     metin: "Hiçbir kütüphane kullanmadan, doğrudan WebGL ile çizilen düşük poligonlu bir dairede geçiyor. Erzağını ve sağlığını yönetirken kapıyı kime açacağına karar veriyorsun.",
-    teknoloji: ["WebGL", "JavaScript"]
+    teknoloji: ["WebGL", "JavaScript"],
+    canli: "https://numanmak.github.io/projeler/gece-misafirleri/", kod: "https://github.com/NumanMak/projeler/tree/main/gece-misafirleri"
   },
   {
     id: "pc", ad: "PC Sağlık Tarayıcı", alan: "arac", tarih: "Kasım 2026", renk: "#4fd18b",
     ozet: "Bilgisayarı tarayan, sormadan dokunmayan araç.",
     metin: "RAM, disk, sürücü, antivirüs ve açılış programları dahil 9 başlığı kontrol ediyor. Tarama yalnızca okuyor; her düzeltme için ayrı onay istiyor. 86 testi var.",
-    teknoloji: ["Python", "Tkinter", "pytest"]
+    teknoloji: ["Python", "Tkinter", "pytest"],
+    kod: "https://github.com/NumanMak/projeler/tree/main/pc-saglik-tarayici"
   }
 ];

@@ -111,7 +111,7 @@
     const b = el("button", { type: "button", className: "satir" },
       el("img", { src: `img/${p.id}.webp`, alt: "", loading: "lazy", width: 900, height: 1125 }),
       el("b", { textContent: p.ad }), el("span", { className: "satir-ozet", textContent: p.ozet }),
-      el("span", { className: "satir-durum" + (p.canli ? " canli" : ""), textContent: p.canli ? "Yayında" : p.tarih }));
+      el("span", { className: "satir-durum" + (p.canli ? " canli" : ""), textContent: p.canli ? "Yayında" : p.kod ? "Kodu açık" : p.tarih }));
     b.onclick = () => ac(i);
     return el("li", {}, b);
   });
