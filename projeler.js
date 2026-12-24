@@ -18,6 +18,13 @@ window.PROJELER = [
     canli: "https://numanmak.github.io/doksan/", kod: "https://github.com/NumanMak/doksan"
   },
   {
+    id: "pota", ad: "Pota", alan: "oyun", tarih: "Aralık 2026", renk: "#ff8b2c",
+    ozet: "Bildikçe potadan uzaklaştığın piksel NBA oyunu.",
+    metin: "Maç başına 7 soru, soru başına 24 saniye. Her isabette bir adım geri gidiyorsun: turnikeden başlayıp tam sahaya kadar. Cevabın ne kadar nadirse puanı o kadar yüksek. 341 soru var, Türkçe ve İngilizce oynanıyor.",
+    teknoloji: ["JavaScript", "Piksel çizim", "Wikipedia verisi"],
+    canli: "https://numanmak.github.io/pota/", kod: "https://github.com/NumanMak/pota"
+  },
+  {
     id: "axostudy", ad: "axostudy", alan: "egitim", tarih: "Aralık 2026", renk: "#ff7f9f",
     ozet: "5. sınıflar için, çalıştıkça büyüyen bir aksolotl.",
     metin: "Öğrenci soru çözdükçe jeton kazanıyor, aksolotlunu besleyip büyütüyor. Konular 2026–2027 müfredat sırasına göre ilerliyor. Ekip projesi, ben geliştirenlerden biriyim.",
