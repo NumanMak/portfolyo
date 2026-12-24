@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numan Mak | Oyunlar, web siteleri ve araçlar</title>
+<meta name="description" content="Numan Mak'ın projeleri: tarayıcı oyunları, eğitim uygulamaları, web siteleri ve araçlar.">
+<meta name="theme-color" content="#080706">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ff5a1f'/><path d='M8 25V7h5l7 10V7h4v18h-5L12 15v10z' fill='%23080706'/></svg>">
+<link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="atla" href="#projeler">Projelere geç</a>
+
+<header class="ust" id="ust">
+  <a class="marka" href="#giris" aria-label="Numan Mak, başa dön">NUMAN</a>
+  <nav class="menu" id="menu" aria-label="Ana menü">
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#alanlar">Alanlar</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#oyna">Oyna</a>
+    <a class="yalniz-mobil" href="#iletisim">İletişim</a>
+  </nav>
+  <a class="dugme cizgili" href="#iletisim">İletişim</a>
+  <button class="menu-ac" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+
+<main>
+  <section class="giris" id="giris">
+    <canvas id="metal" aria-hidden="true"></canvas>
+    <div class="giris-ic">
+      <div class="harfler" id="harfler" role="group" aria-label="Harflerin içindeki projeler"></div>
+      <p class="harf-adi" id="harfAdi" aria-hidden="true"></p>
+      <h1>Aklıma geleni yapıyorum.</h1>
+      <p class="alt">Ben Numan Mak, bilgisayar mühendisliği öğrencisiyim. Oyunlar, web siteleri ve araçlar geliştiriyorum.</p>
+      <a class="dugme dolu" href="#projeler">Projelere bak</a>
+    </div>
+  </section>
+
+  <section class="hakkimda" id="hakkimda">
+    <div class="kap">
+      <h2>Hakkımda</h2>
+      <p class="beyan" id="beyan">Bir fikir aklıma takılınca çalışan bir şeye dönüşene kadar bırakmıyorum. Üç ayda dart tahtasından kuyumcu vitrinine, 11 proje çıktı.</p>
+    </div>
+    <div class="seritler" id="seritler" aria-hidden="true"></div>
+  </section>
+
+  <section class="alanlar" id="alanlar">
+    <div class="kap">
+      <h2>Neler yapıyorum?</h2>
+      <p class="aciklama">Dört alanda üretiyorum. Birini seç, o projeleri göstereyim.</p>
+      <div class="alan-izgara" id="alanIzgara"></div>
+    </div>
+  </section>
+
+  <section class="projeler" id="projeler">
+    <div class="kap">
+      <h2>Projelerim</h2>
+      <p class="aciklama">Sürükle, merak ettiğine tıkla.</p>
+    </div>
+    <div class="vitrin" id="vitrin" tabindex="0" role="group" aria-roledescription="kaydırmalı vitrin" aria-label="Projeler. Ok tuşlarıyla gez, Enter ile aç.">
+      <canvas id="cam" aria-hidden="true"></canvas>
+      <div class="yedek" id="yedek"></div>
+    </div>
+    <div class="kap vitrin-alt">
+      <button class="yuvarlak" id="geri" type="button" aria-label="Önceki proje">←</button>
+      <button class="vitrin-ad" id="vitrinAd" type="button" aria-live="polite"></button>
+      <button class="yuvarlak" id="ileri" type="button" aria-label="Sonraki proje">→</button>
+    </div>
+  </section>
+
+  <section class="liste" id="liste">
+    <div class="kap">
+      <div class="liste-bas">
+        <h2>Hepsi bir arada</h2>
+        <div class="suzgec" id="suzgec" role="group" aria-label="Alana göre süz"></div>
+      </div>
+      <ul class="satirlar" id="satirlar"></ul>
+    </div>
+  </section>
+
+  <section class="oyna" id="oyna">
+    <div class="kap oyna-ic">
+      <div>
+        <h2>Bir el dart?</h2>
+        <p class="aciklama">Dart Vader burada, sayfadan çıkmadan oynanıyor. İlk dokunuş yönü, ikincisi gücü belirliyor.</p>
+        <ul class="gucler">
+          <li><b>Dev</b> Büyük dart, komşu dilimlerin en yükseğini alır</li>
+          <li><b>Buz</b> Kaydırıcılar yarı hıza iner</li>
+          <li><b>Ateş</b> İki komşu dilimin puanı da eklenir</li>
+          <li><b>Altın</b> Atışın puanı ikiye katlanır</li>
+        </ul>
+        <div class="oyna-bag">
+          <button class="dugme dolu" id="kabinAc" type="button">Oyunu başlat</button>
+          <a class="metin-bag" href="https://numanmak.github.io/odevler/odev1.html" target="_blank" rel="noopener">Tam ekranda aç</a>
+        </div>
+      </div>
+      <div class="kabin" id="kabin">
+        <img src="img/dart.webp" alt="Dart Vader açılış ekranı: ahşap duvarda dart tahtası ve neon tabela" width="900" height="1125" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="iletisim" id="iletisim">
+  <div class="kap">
+    <div class="iletisim-ust">
+      <h2>Bir fikrin mi var?</h2>
+      <div>
+        <p class="aciklama">Kodlarım ve yeni projelerim GitHub'da. Bana oradan ulaşabilirsin.</p>
+        <a class="dugme koyu" href="https://github.com/NumanMak" target="_blank" rel="noopener">GitHub'da NumanMak</a>
+      </div>
+    </div>
+    <p class="dev-ad" aria-hidden="true">NUMAN</p>
+    <p class="kunye">© 2026 Numan Mak</p>
+  </div>
+</footer>
+
+<dialog class="detay" id="detay" aria-labelledby="detayAd">
+  <button class="kapat" type="button" id="detayKapat">Kapat</button>
+  <img id="detayImg" src="img/cinar.webp" loading="lazy" alt="" width="900" height="1125">
+  <div class="detay-ic">
+    <p class="detay-tarih" id="detayTarih"></p>
+    <h2 id="detayAd"></h2>
+    <p class="detay-ozet" id="detayOzet"></p>
+    <p id="detayMetin"></p>
+    <ul class="etiketler" id="detayTek"></ul>
+    <div class="detay-bag" id="detayBag"></div>
+  </div>
+</dialog>
+
+<script src="projeler.js"></script>
+<script src="metal.js"></script>
+<script src="cam.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
