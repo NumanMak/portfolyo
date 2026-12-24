@@ -75,9 +75,9 @@ window.PROJELER = [
   },
   {
     id: "gece", ad: "Gece Misafirleri", alan: "oyun", tarih: "Ekim 2026", renk: "#c9a24b",
-    ozet: "Beş gece, on ziyaretçi, üç farklı son.",
-    metin: "Hiçbir kütüphane kullanmadan, doğrudan WebGL ile çizilen düşük poligonlu bir dairede geçiyor. Erzağını ve sağlığını yönetirken kapıyı kime açacağına karar veriyorsun.",
-    teknoloji: ["WebGL", "JavaScript"],
+    ozet: "Beş gece, on ziyaretçi, dört farklı son.",
+    metin: "Eski bir apartman dairesinde geçen gerçekçi 3D korku oyunu. Kapı çalınca dürbünden bakıyor, ziyaretçinin gözünü, elini ve dişini inceleyip içeri alıp almayacağına karar veriyorsun. Karakter görselleri yapay zekâyla üretildi.",
+    teknoloji: ["JavaScript", "Three.js", "Web Audio"],
     canli: "https://numanmak.github.io/projeler/gece-misafirleri/", kod: "https://github.com/NumanMak/projeler/tree/main/gece-misafirleri"
   },
   {
